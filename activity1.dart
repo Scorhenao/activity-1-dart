@@ -109,7 +109,7 @@ menu (){
 
 calculateDistance(double v, double s){
   double distance = v * s;
-  print("La distancia recorrida es: $distance");
+  print("La distancia recorrida es: $distance m");
 }
 
 calculateAverage(double n1, double n2, double n3) {
